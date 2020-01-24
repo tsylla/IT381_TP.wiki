@@ -1,7 +1,7 @@
 # Metasploitable3 : Téléchargement et Installation
 Metasploitable3 est une VM créée spécialement pour contenir un large nombre de vulnérabilités. Elle est destinée à être utilisée pour apprendre et tester les exploits avec [metasploit](https://github.com/rapid7/metasploit-framework). <br>
 Metasploitable3 est distribué sous une licence BSD. <br>
-Dans ce TP, nous allons installer un environnement avec une VM metasploitable3. Pour ce faire, nous utiliserons des images pré-faites et disponibles sur Github.com/rapid7 <br><br>
+Dans ce TP, nous allons installer un environnement avec une VM metasploitable3. Pour ce faire, nous utiliserons des images pré-construites et disponibles sur Github.com/rapid7 <br><br>
 ## Prerequis :
 1. [Vagrant](https://www.vagrantup.com/) : Vagrant est un outil pour construire et gérer des environnements de machines virtuelles dans un seul flux de travail.<br>
 **Installation : ** Télécharger le paquet .deb à partir de https://www.vagrantup.com/downloads.html. Quand le téléchargement est terminé, installer le paquet : <br>
@@ -12,4 +12,8 @@ Installer le plugin vagrant-reload : <br>
 Si VirtualBox n'est pas installé, installer-le en faisant : <br>
 `sudo apt-get install virtualbox`
 
-## Téléchargement des images pré-faites
+## Téléchargement des images pré-construites
+Nous allons utiliser les images pré-construites fournies sur https://app.vagrantup.com/rapid7/. Pour les utiliser, vous aller créer une répertoire de travail : <br>
+`mkdir metasploitable3-workspace` <br>
+`cd metasploitable3-workspace` <br>
+`curl -O https://raw.githubusercontent.com/rapid7/metasploitable3/master/Vagrantfile && vagrant up`
