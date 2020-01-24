@@ -13,7 +13,8 @@ Si VirtualBox n'est pas installé, installer-le en faisant : <br>
 `sudo apt-get install virtualbox`
 
 ## Téléchargement des images pré-construites
-Nous allons utiliser les images pré-construites fournies sur https://app.vagrantup.com/rapid7/. Pour les utiliser, vous aller créer une répertoire de travail : <br>
+Nous allons utiliser les images pré-construites fournies sur https://app.vagrantup.com/rapid7/. Pour les utiliser, vous allez créer une répertoire de travail : <br>
 `mkdir metasploitable3-workspace` <br>
 `cd metasploitable3-workspace` <br>
-`curl -O https://raw.githubusercontent.com/rapid7/metasploitable3/master/Vagrantfile && vagrant up`
+`curl -O https://raw.githubusercontent.com/rapid7/metasploitable3/master/Vagrantfile && vagrant up` <br>
+Cela va un premier temps télécharger un fichier de configuration qui sera par la suite utilisé pour télécharger les VMs metasploitable3 : Windows 2008 et Ubuntu 14.04. Cela devra prendre environ une vingtaine de minutes avec une très bonne connexion Internet. Lorsque ces actions sont terminées, ouvrez VirtualBox. Vous devriez voir deux machines virtuelles supplémentaires.<br>
