@@ -1,2 +1,4 @@
-# Metaplasoitable 3 : Téléchargement et Installation
-
+# Metasploitable 3 : Téléchargement et Installation
+Metasploitable 3 est une VM créée spécialement pour contenir un large nombre de vulnérabilités. Elle est destinée à être utilisée pour apprendre et tester les exploits avec [metasploit](https://github.com/rapid7/metasploit-framework).
+Dans ce TP, nous allons installer un environnement avec une VM metasploitable 3. Dans un second temps, à partir de Kali, nous lancerons un scan avec Nmap sur la machine cible (Windows 2008) pour en découvrir les services réseaux en cours d'exécution. Kali (machine de l'attaquant) et la machine cible seront sur le même réseau local. 
+L'une des applications vulnérables installées est ManageEngine Desktop 9. En effet, la version 9 de ManageEngine Desktop contient quelques vulnérabilités qui nous permettent de téléverser des fichiers et exécuter des commandes sur la machine cible. 
