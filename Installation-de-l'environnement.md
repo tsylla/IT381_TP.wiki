@@ -1,4 +1,15 @@
-# Metasploitable 3 : Téléchargement et Installation
-Metasploitable 3 est une VM créée spécialement pour contenir un large nombre de vulnérabilités. Elle est destinée à être utilisée pour apprendre et tester les exploits avec [metasploit](https://github.com/rapid7/metasploit-framework).
-Dans ce TP, nous allons installer un environnement avec une VM metasploitable 3. Dans un second temps, à partir de Kali, nous lancerons un scan avec Nmap sur la machine cible (Windows 2008) pour en découvrir les services réseaux en cours d'exécution. Kali (machine de l'attaquant) et la machine cible seront sur le même réseau local. 
-L'une des applications vulnérables installées est ManageEngine Desktop 9. En effet, la version 9 de ManageEngine Desktop contient quelques vulnérabilités qui nous permettent de téléverser des fichiers et exécuter des commandes sur la machine cible. 
+# Metasploitable3 : Téléchargement et Installation
+Metasploitable3 est une VM créée spécialement pour contenir un large nombre de vulnérabilités. Elle est destinée à être utilisée pour apprendre et tester les exploits avec [metasploit](https://github.com/rapid7/metasploit-framework).
+Metasploitable3 est distribué sous une licence BSD.
+Dans ce TP, nous allons installer un environnement avec une VM metasploitable3. Pour ce faire, nous utiliserons des images pré-faites et disponibles sur Github.com/rapid7
+## Prerequis :
+1. [Vagrant](https://www.vagrantup.com/) : Vagrant est un outil pour construire et gérer des environnements de machines virtuelles dans un seul flux de travail.
+**Installation : ** Télécharger le paquet .deb à partir de https://www.vagrantup.com/downloads.html. Quand le téléchargement est terminé, installer le paquet :
+`sudo dpkg -i nom_du_paquet_telecharge.deb`
+Installer le plugin vagrant-reload :
+`vagrant plugin install vagrant-reload`
+2. [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+Si VirtualBox n'est pas installé, installer-le en faisant :
+`sudo apt-get install virtualbox`
+
+## Téléchargement des images pré-faites
