@@ -28,4 +28,6 @@ A présent, nous allons configurez l'affichage de la VM. Pour cela, cliquez sur 
 ![VM_display_setting](https://github.com/tidiosky/IT381_TP/blob/tidiosky-img-1/VM_display_setting.png)<br>
 Pour terminer, nous allons désactiver le bureau à distance sur notre VM. Cliquez l'onglet **Bureau à distance** puis décochez la case **Activer le serveur**. <br>
 ![VM_remote_server_disabling](https://github.com/tidiosky/IT381_TP/blob/tidiosky-img-1/VM_remote_server_disabling.png)<br>
-Puis cliquez sur **Ok** pour terminer et enregistrer la configuration. 
+Puis cliquez sur **Ok** pour terminer et enregistrer la configuration. <br>
+Sélectionnez la VM windows2k8 et cliquez sur **Démarrer**. Une fois, la machine démarrée, vous pouvez ouvrir une session avec le nom d'utilisateur **vagrant** et le mot de passe **vagrant**. <br>
+![VM_login](https://github.com/tidiosky/IT381_TP/blob/tidiosky-img-1/vm_login.png)
