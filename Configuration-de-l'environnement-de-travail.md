@@ -20,12 +20,12 @@ Nous allons utiliser les images pré-construites fournies sur https://app.vagran
 Cela va un premier temps télécharger un fichier de configuration qui sera par la suite utilisé pour télécharger les VMs metasploitable3 : Windows 2008 et Ubuntu 14.04. Cela devra prendre environ une vingtaine de minutes avec une très bonne connexion Internet. <br>
 Lorsque ces actions sont terminées, ouvrez VirtualBox. Vous devriez voir deux machines virtuelles supplémentaires. <br>
 ![Metasploitable_VM_In_Vbox](https://github.com/tidiosky/IT381_TP/blob/tidiosky-img-1/VM_In_virtualbox.png)
-<br> Il est important de noter que les VM ne doivent pas être accessibles à partir d'Internet. Selectionnez alors metasploitable3-workspace_win2k8 et cliquez sur Configuration, puis sur Réseau.<br>
+<br> Il est important de noter que les VM ne doivent pas être accessibles à partir d'Internet. Selectionnez alors metasploitable3-workspace_win2k8 et cliquez sur **Configuration**, puis sur **Réseau**.<br>
 ![VM_Network_setup](https://github.com/tidiosky/IT381_TP/blob/tidiosky-img-1/VM_Network_setup.png)<br>
-Pour chaque interface réseau, sélectionnez comme Mode d'accès réseau **Réseau privé hôte**.<br>
+Pour chaque interface réseau, sélectionnez comme **Mode d'accès réseau** **Réseau privé hôte**.<br>
 ![VM_Network_setup2](https://github.com/tidiosky/IT381_TP/blob/tidiosky-img-1/VM_Network_setup2.png)<br>
-A présent, nous allons configurez l'affichage de la VM. Pour cela, cliquez sur Affichage, puis changer la valeur de la mémoire vidéo pour la ramener à 28 Mo. <br>
+A présent, nous allons configurez l'affichage de la VM. Pour cela, cliquez sur **Affichage**, puis changer la valeur de la mémoire vidéo pour la ramener à **28 Mo**. <br>
 ![VM_display_setting](https://github.com/tidiosky/IT381_TP/blob/tidiosky-img-1/VM_display_setting.png)<br>
 Pour terminer, nous allons désactiver le bureau à distance sur notre VM. Cliquez l'onglet **Bureau à distance** puis décochez la case **Activer le serveur**. <br>
 ![VM_remote_server_disabling](https://github.com/tidiosky/IT381_TP/blob/tidiosky-img-1/VM_remote_server_disabling.png)<br>
-Puis cliquez sur Ok pour terminer et enregistrer la configuration. 
+Puis cliquez sur **Ok** pour terminer et enregistrer la configuration. 
