@@ -33,9 +33,9 @@ Sélectionnez la VM windows2k8 et cliquez sur **Démarrer**. Une fois, la machin
 ![VM_login](https://github.com/tidiosky/IT381_TP/blob/tidiosky-img-1/vm_login.png)
 
 ##Alternative : Windows
-Téléchargez et installez la version Windows de Vagrant : https://www.vagrantup.com/downloads.html
-Téléchargez et installez VirtualBox : https://www.virtualbox.org/wiki/Downloads
-`mkdir metasploitable3-workspace
-cd metasploitable3-workspace
-Invoke-WebRequest -Uri "https://raw.githubusercontent.com/rapid7/metasploitable3/master/Vagrantfile" -OutFile "Vagrantfile"
+Téléchargez et installez la version Windows de Vagrant : https://www.vagrantup.com/downloads.html <br>
+Téléchargez et installez VirtualBox : https://www.virtualbox.org/wiki/Downloads <br><br>
+`mkdir metasploitable3-workspace <br>
+cd metasploitable3-workspace <br>
+Invoke-WebRequest -Uri "https://raw.githubusercontent.com/rapid7/metasploitable3/master/Vagrantfile" -OutFile "Vagrantfile" <br>
 vagrant up`
