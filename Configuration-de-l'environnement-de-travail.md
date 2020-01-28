@@ -39,3 +39,6 @@ Téléchargez et installez VirtualBox : https://www.virtualbox.org/wiki/Download
 `cd metasploitable3-workspace` <br>
 `Invoke-WebRequest -Uri "https://raw.githubusercontent.com/rapid7/metasploitable3/master/Vagrantfile" -OutFile "Vagrantfile" ` <br>
 `vagrant up`
+
+##Kali Linux :
+Si Kali n'est pas disponible, téléchargez son image ISO. Elle sera lancée en live sur une VM VirtualBox et nous pourrons méner toutes nos opérations pour la première fois. En revanche, pour une utilisation durable, notamment avec l'installation de plusieurs outils, il faudra alors installer Kali sur une VM.
