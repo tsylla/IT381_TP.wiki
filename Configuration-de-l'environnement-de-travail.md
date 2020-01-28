@@ -42,3 +42,4 @@ Téléchargez et installez VirtualBox : https://www.virtualbox.org/wiki/Download
 
 ##Kali Linux :
 Si Kali n'est pas disponible, téléchargez son image ISO. Elle sera lancée en live sur une VM VirtualBox et nous pourrons méner toutes nos opérations pour la première fois. En revanche, pour une utilisation durable, notamment avec l'installation de plusieurs outils, il faudra alors installer Kali sur une VM.
+Lien de téléchargement : https://cdimage.kali.org/kali-2019.4/kali-linux-2019.4-i386.iso.
