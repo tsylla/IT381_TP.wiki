@@ -1,21 +1,21 @@
 # 1. Introduction
 L'analyse de la mémoire vive (RAM) est une partie très importante dans le forensic. Elle permet de trouver les malwares et/ou autres programmes malveillants éventuels
 en cours d'exécution sur le système. Ce TP sera basé sur l'utilisation de **Volatility**, un outil open source pour l'analyse de mémoire vive. Il peut être utilisé sur les 
-systèmes 32 et 64 bits et supporte Windows, Linux, Mac et les systèmes Android. **Le framework Volatility ** est écrit en Python et peux donc être aisement utilisé sur les OS 
+systèmes 32 et 64 bits et supporte Windows, Linux, Mac et les systèmes Android. **Le framework Volatility** est écrit en Python et peux donc être aisement utilisé sur les OS 
 compatibles Python. Il peut analyser les dumps de mémoire de machines physiques, de VM VMWare et VirtualBox, etc.<br>
 Le plugin `malfind` permet de rapidement dumper les processus malicieux et les analyser. `cmdscan` est utilié pour savoir les dernières commandes exécutées sur la machine compromise.
 Les outils en ligne [Virus Total](https://www.virustotal.com/gui/home/upload) et [Payload Security](https://www.crunchbase.com/organization/payload-security) peuvent être utilisés pour vérifier les résultats des analyses. <br>
-**Format mémoire supporté par Volatility ** : <br>
-    - Mémoire physique Raw <br>
-    - Firewire (IEEE 1394) <br>
-    - Expert Witness (EWF) <br>
-    - 32 and 64-bit Windows Crash Dump <br>
-    - 32 and 64-bit Windows Hibernation <br>
-    - 32 and 64-bit MachO files <br> 
-    - Virtualbox Core Dumps <br>
-    - VMware Saved State (.vmss) and Snapshot (.vmsn)<br>
-    - HPAK Format (FastDump) <br>
-    - QEMU memory dumps<br><br>
+**Format mémoire supporté par Volatility** : <br>
+    * Mémoire physique Raw <br>
+    * Firewire (IEEE 1394) <br>
+    * Expert Witness (EWF) <br>
+    * 32 and 64-bit Windows Crash Dump <br>
+    * 32 and 64-bit Windows Hibernation <br>
+    * 32 and 64-bit MachO files <br> 
+    * Virtualbox Core Dumps <br>
+    * VMware Saved State (.vmss) and Snapshot (.vmsn)<br>
+    * HPAK Format (FastDump) <br>
+    * QEMU memory dumps<br><br>
 # 2. Installation 
 Volatility est par défaut installé sur Kali Linux. Pour toute autre raison si vous ne disposez pas de Volatility sur votre système (par exemple autre que Kali), installez-le :<br><br>
 `apt-get install volatility` <br><br>
@@ -54,7 +54,7 @@ Il est possible d'afficher l'arborescence des processus pour connaitre les proce
 Le résultat de pstree montre les processus avec leurs PID et PPID (PID du parent). <br>
 A présent, nous allons utiliser **malfind** pour trouver les DLL des processus malicieux. Le résultat de **malfind** effectue un dump du DLL malicieux dans un répertoire de sortie.<br><br>
 
-`volatility --profile=profil_detecte malfind -D chemin_vers_dossier_output/pid-numeroPID -p le_PID_du_process -f ram_nom_vm_date_heure_copie` <br><br>.
+`volatility --profile=profil_detecte malfind -D chemin_vers_dossier_output/pid-numeroPID -p le_PID_du_process -f ram_nom_vm_date_heure_copie` <br><br>
 
 Réalisez cette action pour chaque processus douteux. Si le processus comporte des DLL douteux, ils sont dumpés dans le répertoire de sortie. <br>
 Créer un hash de chaque dossier de sortie de l'analyse malfind. <br>
