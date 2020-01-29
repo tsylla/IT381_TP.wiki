@@ -29,6 +29,7 @@ Nous allons récupérer les références (adresses) de la mémoire principale (s
 1. A partir du résultat envoyé, quelle est l'offset de départ de la section LOAD ? Quelle est sa taille en Mo, en Go ? <br><br>
 Extrayez la RAM en utilisant la commande suivante : <br><br>
 `size=taille_en_octet;off=_adresse_offset;head -c $(($size+$off)) dump_nom_vm_date_heure.elf|tail -c +$(($off+1)) > ram_nom_vm_date_heure.raw` <br><br>
+**NB: Il faut ajouter la valeur 0x comme préfixe de taille_en_octet et off.**
 A présent, créer un hash du fichier de la RAM en utilisant l'algorithme SHA-256, sauvegardez un fichier. Ce hash sera utilisé pour vérifier que le fichier n'a pas été altéré lors de l'analyse. <br><br>
 `sha256sum ram_nom_vm_date_heure.raw > ram_checksum.txt` <br><br>
 2. Quel est le hash généré ? Selon vous, que pourrais-t-il se passer si un octect du fichier RAM est modifié ? 
