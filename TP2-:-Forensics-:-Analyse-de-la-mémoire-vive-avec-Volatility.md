@@ -1,4 +1,4 @@
-#1. Introduction
+# 1. Introduction
 L'analyse de la mémoire vive (RAM) est une partie très importante dans le forensic. Elle permet de trouver les malwares et/ou autres programmes malveillants éventuels
 en cours d'exécution sur le système. Ce TP sera basé sur l'utilisation de **Volatility**, un outil open source pour l'analyse de mémoire vive. Il peut être utilisé sur les 
 systèmes 32 et 64 bits et supporte Windows, Linux, Mac et les systèmes Android. **Le framework Volatility ** est écrit en Python et peux donc être aisement utilisé sur les OS 
@@ -16,10 +16,10 @@ Les outils en ligne [Virus Total](https://www.virustotal.com/gui/home/upload) et
     - VMware Saved State (.vmss) and Snapshot (.vmsn)<br>
     - HPAK Format (FastDump) <br>
     - QEMU memory dumps<br><br>
-#2. Installation 
+# 2. Installation 
 Volatility est par défaut installé sur Kali Linux. Pour toute autre raison si vous ne disposez pas de Volatility sur votre système (par exemple autre que Kali), installez-le :<br><br>
 `apt-get install volatility` <br><br>
-#3. Dump de la RAM de la VM VirtualBox
+# 3. Dump de la RAM de la VM VirtualBox
 L'outil **VBoxManage** nous permet de créer un extrait de la mémoire RAM d'une VM en cours d'exécution. Pour ce faire, nous allons spécifier l'option `dumpvmcore --filename <name>`. Cela
  va créer un dump (capture) de la VM en cours d'exécution qui sera sauvegardé dans le fichier spécifié. Le fichier créé aura l'extension standart ELF (Executable et Linkable Format) et comportera 
  quelques extensions [documentation de VBoxManage](https://www.virtualbox.org/manual/ch12.html#ts_guest-core-format).<br><br>
@@ -37,10 +37,10 @@ Effectuez une copie du fichier. Nous travaillerons à partir de cette copie. Cel
 Créez à nouveau un hash de la copie du fichier. <br><br>
 3. Quel est le hash généré ?
  
-#4. Analyse avec Volatility 
+# 4. Analyse avec Volatility 
 Pour commencer, il faut identifier les profils pris en charge par l'image RAM dumpé. Pour ce faire, exécutez la commande suivante : <br><br>
 `volatility -f ram_nom_vm_date_heure_copie.raw imageinfo` <br><br>
-##a. Trouver les processus malicieux
+## a. Trouver les processus malicieux
 4. Quels sont les profils déterminés ? Lequel choisir pour la suite de l'analyse ?<br><br>
 
 Maintenant, nous allons lister les processus en cours d'exécution dans le dump de la mémoire. Le plugin **pslist** de volatility permet de lister les processus en cours d'exécution dans la RAM.<br><br>
@@ -60,12 +60,12 @@ Réalisez cette action pour chaque processus douteux. Si le processus comporte d
 Créer un hash de chaque dossier de sortie de l'analyse malfind. <br>
 Maintenant nous allons scannés les dumps des processus douteux s'ils existent en utilisant un antivirus (Windows defender, Malware bytes, bit defender, etc. ou par Virus Total). <br> <br>
 6. Que vous reporte l'analyse antivirus? <br><br>
-##b. Historique des commandes exécutées
+## b. Historique des commandes exécutées
 A présent, nous allons chercher à avoir l'historique des commandes exécutées sur la machine si intrusion il y'a eu lieu. Comme énoncé **cmdscan** permet d'avoir l'historique des commandes exécutées sur la machine cible.
 <br><br>
 `volatility --profile=profil_detecte cmdscan -f ram_nom_vm_date_heure_copie.raw` <br><br>
 7. Que montre le résultat de **cmdscan** ?	<br><br>
-##c. Analyse des connexions réseau
+## c. Analyse des connexions réseau
 Toujours à partir du dump de la RAM, on peut effectuer une analyse des connexions réseau avec **netscan**.  <br><br>
 `volatility --profile=profil_detecte cmdscan -f ram_nom_vm_date_heure_copie.raw` <br><br>
 
