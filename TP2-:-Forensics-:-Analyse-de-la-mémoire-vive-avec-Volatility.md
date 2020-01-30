@@ -68,7 +68,7 @@ A présent, nous allons chercher à avoir l'historique des commandes exécutées
 7. Que montre le résultat de **cmdscan** ?	<br><br>
 ## c. Analyse des connexions réseau
 Toujours à partir du dump de la RAM, on peut effectuer une analyse des connexions réseau avec **netscan**.  <br><br>
-`volatility --profile=profil_detecte cmdscan -f ram_nom_vm_date_heure_copie.raw` <br><br>
+`volatility --profile=profil_detecte netscan -f ram_nom_vm_date_heure_copie.raw` <br><br>
 
 8. Que nous renseigne le résultat de cette commande ? Par exemple, quel était le numéro de port utilisé, l'adresse IP de la machine de l'attaquant et le nom du processus utilisé ? 
 
