@@ -47,7 +47,7 @@ Dans le résultat qui s'affiche, l'on voit trois options intéressantes : PASS_F
 où nous avons un compte **root** sans mot de passe par exemple, il n'est pas nécessaire de spécifier le PASS_FILE. Il n'est pas également nécessaire de spécifier
 RPORT car mysql tourne sur son port par défaut. L'option PASS_FILE correspond au dictionnaire de mot de passe qui sera utilisé par l'exploit pour l'attaque. <br><br>
 `set PASS_FILE /var/tmp/mot_de_passe.txt `  <br>
-`set RHSOT adresse_ip_metasploitable_2` <br>
+`set RHOST adresse_ip_metasploitable_2` <br>
 `set USERNAME root ` <br><br>
 A présent vérifiez les options pour voir si les modifications ont été prise en compte. Une fois cela effectué, lancer l'exploit. <br>
 3. Qu'est ce qui se produit une fois l'exploit est lancé ? Est ce que l'exploit réussi ? 
