@@ -31,7 +31,7 @@ quelques mots de passe à ce nouveau dictionnaire.
 `echo "msfadmin" >> mot_de_passe.txt `<br>
 `echo "root" >> mot_de_passe.txt `<br>
 `echo "toor" >> mot_de_passe.txt `<br>
-`echo mot_de_passe.txt` <br><br>
+`cat mot_de_passe.txt` <br><br>
 
 2. Quel est la sortie sur l'écran ?
 ## d. Exploit (Kali)
