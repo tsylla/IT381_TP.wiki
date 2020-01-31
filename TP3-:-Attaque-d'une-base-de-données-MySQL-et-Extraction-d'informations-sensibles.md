@@ -79,4 +79,5 @@ cartes de crédit ? <br><br>
 8. Comment le script affiche les contenus sensibles des tables de la base de données qu'il a trouvé et qui contiennet les informations concernant les mot de passes? <br><br>
 
 9. Utilisez le script pour rechercher comme chaine **credit|password**. <br>
-10. Comment le script affiche les contenus sensibles des tables de la base de données qu'il a trouvé et qui contiennet les informations concernant les cartes de crédit ou mot de passes? <br><br>
+10. Comment le script affiche les contenus sensibles des tables de la base de données qu'il a trouvé et qui contiennet les informations concernant les cartes de crédit ou mot de passes? <br>
+11. Proposez les solutions pour empêcher une telle attaque à l'avenir.<br>
