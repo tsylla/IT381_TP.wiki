@@ -27,7 +27,7 @@ Testez la connexion au serveur avec le nouveau de mot de passe :<br><br>
 Allez dans le répertoire /var/tmp. Nous allons récuperer une partie d'un dictionnaire de mot de passe et créer un petit dictionnaire avec cela. Ensuite, nous ajouterons 
 quelques mots de passe à ce nouveau dictionnaire.
 `cd /var/tmp` <br>
-`grep -v "^#" /usr/share/passwords/john/password.lst | head > mot_de_passe.txt` <br>
+`grep -v "^#" /usr/share/john/password.lst | head > mot_de_passe.txt` <br>
 `echo "msfadmin" >> mot_de_passe.txt `<br>
 `echo "root" >> mot_de_passe.txt `<br>
 `echo "toor" >> mot_de_passe.txt `<br>
