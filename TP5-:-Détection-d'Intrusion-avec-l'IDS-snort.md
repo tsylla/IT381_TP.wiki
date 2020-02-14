@@ -8,7 +8,8 @@ Exemple : u2spewfoo /var/log/snort/snort.log
 # Simple détection d'une attaque réseau
 Réaliser une attaque de type ARP Spoofing/Poisoning avec Ettercap. <br>
 Snort détecte-t-il l'attaque ? Si non, configurez le préprocesseur arpspoof pour qu'il détecte ce type de message.
-Balayez le réseau avec un scan standard nmap. Qu'est ce que vous remarquez ?
+Balayez le réseau avec un scan standard nmap. <br>
+Qu'est ce que vous remarquez ?
 A présent réalisez un scan nmap par fragmentation. snort a-t-il généré une alerte ? Comment peut-on y remedier ?
 # Mise en œuvre : attaque
 Dans cette partie, vous devez réaliser deux attaques distinctes sur deux machines cibles distinctes (Windows/Ubuntu). Pour accélerer les attaques,
