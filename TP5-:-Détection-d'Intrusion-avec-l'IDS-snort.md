@@ -8,7 +8,7 @@ Exemple : u2spewfoo /var/log/snort/snort.log
 # Simple détection d'une attaque réseau
 Réaliser une attaque de type ARP Spoofing/Poisoning avec Ettercap. <br>
 Snort détecte-t-il l'attaque ? Si non, configurez le préprocesseur arpspoof pour qu'il détecte ce type de message.
-Balayez le réseau avec un scan standard nmap. <br>
+Balayez le réseau avec un scan standard nmap. Une aide est disponible à cette [adresse](http://manual-snort-org.s3-website-us-east-1.amazonaws.com/node17.html). <br>
 Qu'est ce que vous remarquez ?
 A présent réalisez un scan nmap par fragmentation. snort a-t-il généré une alerte ? Comment peut-on y remedier ?
 # Mise en œuvre : attaque
@@ -19,5 +19,5 @@ Vous documenterez chacune des attaques. Il vous faudra également mettre en oeuv
 # Detection de l'attaque :
 Tout en menant les attaques, vous devriez analyser les alertes envoyées par la console sguil de Security Onion,
  et vous menez des investigations pour comprendre ce qui se passe. Et s'il n'y a pas d'alerte sur une action d'une attaque, écrivez la règle, 
-et reéssayez l'attaque. Si nécessaire, écrivez la règle de [préprocesseur](). Documentez. <br>
+et reéssayez l'attaque. Si nécessaire, écrivez la règle de [préprocesseur](http://manual-snort-org.s3-website-us-east-1.amazonaws.com/node17.html). Documentez. <br>
 Est ce que snort peut détecter une attaque zero-jour ? Si non, pourquoi ? Si oui, comment ?
