@@ -6,7 +6,7 @@ par l'attaquant. Le TP sera entièrement réalisé sur virtualbox.<vr>
 Les logs snort sont au format binaire. Il est possible de les lires en utilisant l'outil u2spewfoo. <br>
 Exemple : u2spewfoo /var/log/snort/snort.log
 # Preréquis 
-Avant de commencer ce TP, vous devez lire [ceci](https://drive.google.com/open?id=1wJP2BWPr0K-WOeUF52pV1RFZNjb-CjDl). 
+Avant de commencer ce TP, vous devez lire [ceci](https://drive.google.com/open?id=1ba2wos0H3NFO04ma_malqYhOYsuArrSA). 
 # Simple détection d'une attaque réseau
 Réaliser une attaque de type ARP Spoofing/Poisoning avec Ettercap. <br>
 Snort détecte-t-il l'attaque ? Si non, configurez le préprocesseur arpspoof pour qu'il détecte ce type de message.
