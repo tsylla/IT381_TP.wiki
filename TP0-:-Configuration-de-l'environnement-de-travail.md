@@ -11,7 +11,13 @@ Installez le plugin vagrant-reload : <br>
 2. [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 Si VirtualBox n'est pas installé, installez-le en faisant : <br>
 `sudo apt-get install virtualbox`
-
+## Alternative : Windows
+Téléchargez et installez la version Windows de Vagrant : https://www.vagrantup.com/downloads.html <br>
+Téléchargez et installez VirtualBox : https://www.virtualbox.org/wiki/Downloads <br><br>
+`mkdir metasploitable3-workspace ` <br>
+`cd metasploitable3-workspace` <br>
+`Invoke-WebRequest -Uri "https://raw.githubusercontent.com/rapid7/metasploitable3/master/Vagrantfile" -OutFile "Vagrantfile" ` <br>
+`vagrant up`
 ## Téléchargement des images pré-construites
 Nous allons utiliser les images pré-construites fournies sur https://app.vagrantup.com/rapid7/. Pour les utiliser, vous allez créer une répertoire de travail : <br>
 `mkdir metasploitable3-workspace` <br>
@@ -32,13 +38,6 @@ Puis cliquez sur **Ok** pour terminer et enregistrer la configuration. <br>
 Sélectionnez la VM windows2k8 et cliquez sur **Démarrer**. Une fois, la machine démarrée, vous pouvez ouvrir une session avec le nom d'utilisateur **vagrant** et le mot de passe **vagrant**. <br>
 ![VM_login](https://github.com/tidiosky/IT381_TP/blob/tidiosky-img-1/vm_login.png)
 
-##Alternative : Windows
-Téléchargez et installez la version Windows de Vagrant : https://www.vagrantup.com/downloads.html <br>
-Téléchargez et installez VirtualBox : https://www.virtualbox.org/wiki/Downloads <br><br>
-`mkdir metasploitable3-workspace ` <br>
-`cd metasploitable3-workspace` <br>
-`Invoke-WebRequest -Uri "https://raw.githubusercontent.com/rapid7/metasploitable3/master/Vagrantfile" -OutFile "Vagrantfile" ` <br>
-`vagrant up`
 
 ##Kali Linux :
 Si Kali n'est pas disponible, téléchargez son image ISO. Elle sera lancée en live sur une VM VirtualBox et nous pourrons méner toutes nos opérations pour la première fois. En revanche, pour une utilisation durable, notamment avec l'installation de plusieurs outils, il faudra alors installer Kali sur une VM.
