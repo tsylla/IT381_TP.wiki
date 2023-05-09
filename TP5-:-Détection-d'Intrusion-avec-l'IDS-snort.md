@@ -2,7 +2,8 @@
 Dans ce TP, vous aurez à mettre en oeuvre un IDS, en occurrence **snort** pour détecter des intrusions dans un réseau. 
 L'environnement de TP est composé des éléments suivants : Un serveur vulnérable (Windows/Ubuntu), une vm Security Onion, et une machine Kali utilisée 
 par l'attaquant. Le TP sera entièrement réalisé sur virtualbox.<vr>
-![TP5_Environnement](https://github.com/tidiosky/IT381_TP/blob/tidiosky-img-1/env_tp_5.png) <br>
+
+![TP5_Environnement](https://github.com/tsylla/IT381_TP/blob/master/pentest_archi.png) <br>
 Les logs snort sont au format binaire. Il est possible de les lires en utilisant l'outil u2spewfoo. <br>
 Exemple : u2spewfoo /var/log/snort/snort.log
 # Preréquis 
