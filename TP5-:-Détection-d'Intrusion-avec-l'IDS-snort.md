@@ -19,7 +19,7 @@ vous pouvez utiliser **armitage**. Un petit tuto sur comment utiliser armitage e
 A chaque fois, vous devrez prendre le contrôle du compte administrateur de la dite machine. <br>
 Vous documenterez chacune des attaques. Il vous faudra également mettre en oeuvre des moyens pour effacer vos traces tout au long des attaques.
 # Detection de l'attaque :
-Tout en menant les attaques, vous devriez analyser les alertes envoyées par la console sguil de Security Onion,
+Tout en menant les attaques, vous devriez analyser les alertes envoyées par la console View de snort dans pfSense,
  et vous menez des investigations pour comprendre ce qui se passe. Et s'il n'y a pas d'alerte sur une action d'une attaque, écrivez la règle, 
 et reéssayez l'attaque. Si nécessaire, écrivez la règle de [préprocesseur](http://manual-snort-org.s3-website-us-east-1.amazonaws.com/node17.html). Documentez. <br>
 Est ce que snort peut détecter une attaque zero-jour ? Si non, pourquoi ? Si oui, comment ?
