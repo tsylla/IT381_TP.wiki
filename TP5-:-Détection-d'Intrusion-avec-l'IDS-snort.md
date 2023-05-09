@@ -15,7 +15,7 @@ Qu'est ce que vous remarquez ?
 A présent réalisez un scan nmap par fragmentation. snort a-t-il généré une alerte ? Comment peut-on y remedier ?
 # Mise en œuvre : attaque
 Dans cette partie, vous devez réaliser deux attaques distinctes sur deux machines cibles distinctes (Windows/Ubuntu). Pour accélerer les attaques,
-vous pouvez utiliser **armitage**.<br>
+vous pouvez utiliser **armitage**. Un petit tuto sur comment utiliser armitage est disponible à cette [adresse](https://linuxtrack.net/viewtopic.php?id=418)<br>
 A chaque fois, vous devrez prendre le contrôle du compte administrateur de la dite machine. <br>
 Vous documenterez chacune des attaques. Il vous faudra également mettre en oeuvre des moyens pour effacer vos traces tout au long des attaques.
 # Detection de l'attaque :
